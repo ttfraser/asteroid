@@ -1,3 +1,2 @@
-{"timestamp": "14:46:37.774", "elapsed_s": 1, "frame": 60, "screen_size": [1280, 720]}
-{"timestamp": "14:46:38.816", "elapsed_s": 2, "frame": 120, "screen_size": [1280, 720]}
-{"timestamp": "14:46:39.858", "elapsed_s": 3, "frame": 180, "screen_size": [1280, 720]}
+{"timestamp": "16:59:29.423", "elapsed_s": 1, "frame": 60, "screen_size": [1280, 720], "player": {"type": "Player", "pos": [640.0, 360.0], "vel": [0.0, 0.0], "rad": 20, "rot": 0}}
+{"timestamp": "16:59:30.470", "elapsed_s": 2, "frame": 120, "screen_size": [1280, 720], "player": {"type": "Player", "pos": [640.0, 360.0], "vel": [0.0, 0.0], "rad": 20, "rot": 0}}
