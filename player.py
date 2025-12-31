@@ -7,6 +7,7 @@ class Player(CircleShape):
         super().__init__(x, y, PLAYER_RADIUS)
         self.rotation = 0
         self.shoot_cooldown = 0
+        
     def triangle(self):
         forward = pygame.Vector2(0, 1).rotate(self.rotation)
         right = pygame.Vector2(0, 1).rotate(self.rotation + 90) * self.radius / 1.5
@@ -45,9 +46,7 @@ class Player(CircleShape):
     def shoot(self):
         if self.shoot_cooldown > 0:
             return
-        shot = Shot(self.position.x, self.position.y)
-        direction = pygame.Vector2(0, 1)
-        direction = direction.rotate(self.rotation)
-        direction = direction * PLAYER_SHOOT_SPEED
-        shot.velocity = direction
         self.shoot_cooldown = PLAYER_SHOOT_COOLDOWN_SECONDS
+        shot = Shot(self.position.x, self.position.y)
+        shot.velocity = direction
+        direction = pygame.Vector2(0, 1).rotate(self.rotation) * PLAYER_SHOOT_SPEED
